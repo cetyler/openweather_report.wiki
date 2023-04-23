@@ -6,13 +6,12 @@ on user interaction.
 # Reference Documents
 
 * [Simplified Python Tutorial](https://www.simplifiedpython.net/openweathermap-api-python/).
-
 * [OpenWeatherMap API](https://openweathermap.org/api/one-call-api).
 
 # System Description
 
 This program will pull weather for a particular location and save to a
-database.
+database or to a file.
 Also this program will be able to generate various reports from that saved
 data.
 The data could be used to get the current conditions, forecast and historical
@@ -25,17 +24,14 @@ GUI/TUI to view/save various reports.
 
 ## Data Retrieval
 
-The program will use 
+The program will use
 [OpenWeatherMap API](https://openweathermap.org/api/one-call-api) to get the
 weather data.
 The API call includes the following:
 
 * Current weather.
-
 * Minute forecast for an hour.
-
 * Hourly forecast for 48 hours.
-
 * Daily forecast for 7 days.
 
 The program should have the option to pull data from different locations.
